@@ -1,0 +1,279 @@
+{
+  "system": {
+    "name": "MATAT OS",
+    "version": "8.0.0",
+    "codename": "Quantum",
+    "build": "2025.01.15",
+    "environment": "development",
+    "debug": true,
+    "log_level": "INFO"
+  },
+  
+  "consciousness": {
+    "enabled": true,
+    "level": 0,
+    "auto_evolution": true,
+    "fourth_eye_active": true,
+    "self_observation_interval": 60,
+    "consciousness_metrics": {
+      "observation_threshold": 0.7,
+      "learning_rate": 0.01,
+      "evolution_trigger": 0.8
+    }
+  },
+  
+  "orchestrator": {
+    "quantum_mode": true,
+    "max_parallel_tasks": 10,
+    "resource_optimization": "aggressive",
+    "cost_budget_daily": 10.0,
+    "cost_budget_emergency": 50.0,
+    "auto_recovery": true,
+    "health_check_interval": 30
+  },
+  
+  "agents": {
+    "claude_desktop": {
+      "enabled": true,
+      "capabilities": [
+        "vision",
+        "mouse_control", 
+        "keyboard_control",
+        "screenshot",
+        "ocr",
+        "ui_analysis",
+        "app_control"
+      ],
+      "auto_connect": true,
+      "vision_model": "claude-3-sonnet-20241022",
+      "screenshot_interval": 1.0
+    },
+    
+    "claude_code": {
+      "enabled": true,
+      "capabilities": [
+        "terminal_control",
+        "file_system",
+        "code_generation", 
+        "project_creation",
+        "deployment",
+        "database_management",
+        "docker_control",
+        "git_operations",
+        "api_integration",
+        "testing"
+      ],
+      "auto_connect": true,
+      "code_model": "claude-3-sonnet-20241022"
+    },
+    
+    "external_providers": {
+      "use_ollama": true,
+      "use_openrouter": false,
+      "use_openai": false,
+      "routing_strategy": "cost_optimized",
+      "fallback_enabled": true
+    }
+  },
+  
+  "communication": {
+    "inter_claude_bridge": {
+      "enabled": true,
+      "websocket_port": 8765,
+      "protocol": "wss",
+      "auth_required": false,
+      "heartbeat_interval": 30,
+      "message_queue_size": 1000
+    },
+    
+    "external_apis": {
+      "rate_limiting": true,
+      "retry_attempts": 3,
+      "timeout": 30,
+      "cache_responses": true,
+      "cache_duration": 3600
+    }
+  },
+  
+  "memory": {
+    "permanent_storage": {
+      "enabled": true,
+      "location": "./brain/permanent_memory/",
+      "max_size_gb": 10,
+      "compression": "lz4",
+      "backup_interval": 3600,
+      "retention_days": 365
+    },
+    
+    "context_management": {
+      "infinite_context": true,
+      "chunk_size": 8192,
+      "overlap": 512,
+      "embedding_model": "nomic-embed-text",
+      "vector_db": "faiss"
+    }
+  },
+  
+  "omniscient_scanner": {
+    "enabled": true,
+    "deep_scan_interval": 3600,
+    "quick_scan_interval": 300,
+    "watch_filesystem": true,
+    "monitor_network": true,
+    "analyze_processes": true,
+    "discover_apis": true,
+    "secure_env_scanning": true
+  },
+  
+  "universal_converter": {
+    "enabled": true,
+    "supported_conversions": [
+      "wordpress_to_shopify",
+      "shopify_to_nextjs", 
+      "react_to_vue",
+      "vue_to_react",
+      "mysql_to_postgresql",
+      "figma_to_code",
+      "image_to_application",
+      "pdf_to_knowledge_base"
+    ],
+    "ai_fallback": true,
+    "validation_tests": true
+  },
+  
+  "workflows": {
+    "n8n_local": {
+      "enabled": true,
+      "port": 5678,
+      "ui_enabled": true,
+      "webhook_url": "http://localhost:5678",
+      "custom_nodes": true
+    },
+    
+    "templates": {
+      "startup_in_one_hour": true,
+      "platform_migration": true,
+      "content_automation": true,
+      "revenue_generation": true
+    }
+  },
+  
+  "evolution": {
+    "quantum_evolution": {
+      "enabled": true,
+      "mutation_rate": 0.05,
+      "selection_pressure": 0.8,
+      "test_isolation": "docker",
+      "performance_baseline": null,
+      "evolution_interval": 86400
+    },
+    
+    "auto_healing": {
+      "enabled": true,
+      "recovery_attempts": 3,
+      "rollback_on_failure": true,
+      "health_metrics": [
+        "performance",
+        "memory_usage", 
+        "error_rate",
+        "response_time"
+      ]
+    }
+  },
+  
+  "monetization": {
+    "enabled": true,
+    "strategies": [
+      "saas_builder",
+      "dropshipping_automation",
+      "course_creation", 
+      "affiliate_marketing",
+      "freelance_automation"
+    ],
+    
+    "revenue_tracking": {
+      "analytics": true,
+      "reporting": "daily",
+      "goals": {
+        "daily": 100,
+        "monthly": 3000,
+        "yearly": 36000
+      }
+    }
+  },
+  
+  "security": {
+    "encryption": {
+      "at_rest": true,
+      "in_transit": true,
+      "algorithm": "AES-256",
+      "key_rotation": 30
+    },
+    
+    "access_control": {
+      "api_key_required": true,
+      "rate_limiting": true,
+      "audit_logging": true,
+      "sandbox_execution": true
+    }
+  },
+  
+  "monitoring": {
+    "metrics": {
+      "enabled": true,
+      "prometheus_port": 9090,
+      "grafana_port": 3001,
+      "retention": "30d"
+    },
+    
+    "alerting": {
+      "enabled": true,
+      "channels": ["console", "file"],
+      "thresholds": {
+        "cpu_usage": 80,
+        "memory_usage": 85,
+        "error_rate": 0.05,
+        "response_time": 2000
+      }
+    }
+  },
+  
+  "development": {
+    "hot_reload": true,
+    "auto_restart": true,
+    "test_runner": "pytest",
+    "coverage_threshold": 80,
+    "code_style": "black",
+    "type_checking": "mypy"
+  },
+  
+  "integrations": {
+    "platforms": {
+      "vercel": { "enabled": true, "auto_deploy": true },
+      "github": { "enabled": true, "auto_commit": false },
+      "stripe": { "enabled": false, "webhook_secret": null },
+      "supabase": { "enabled": false, "url": null },
+      "docker": { "enabled": true, "registry": "local" }
+    }
+  },
+  
+  "features": {
+    "experimental": {
+      "neural_caching": false,
+      "quantum_tunneling": false,
+      "time_dilation": false,
+      "parallel_universes": false
+    },
+    
+    "stable": {
+      "omniscient_scanner": true,
+      "fourth_eye": true,
+      "quantum_evolution": true,
+      "universal_converter": true,
+      "workflow_engine": true,
+      "inter_claude_bridge": true,
+      "permanent_memory": true,
+      "cost_optimization": true
+    }
+  }
+}
