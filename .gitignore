@@ -1,0 +1,109 @@
+# MATAT OS v8.0 "Quantum" - Exclusions Git
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+eternal_logs/*.log
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Memory files
+*.mmap
+brain/permanent_memory/*.mmap
+
+# Secrets et clés
+.env
+*.key
+*.pem
+secrets/
+api_keys/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Evolution mutations en cours
+evolution/mutations/temp_*
+evolution/test_containers/container_*
+
+# Analytics
+system/analytics_dashboard/data/*
